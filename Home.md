@@ -1,1 +1,1 @@
-Welcome to the codefest wiki!
+个人日志
