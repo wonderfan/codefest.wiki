@@ -1,1 +1,1 @@
-Welcome to the codefest wiki!
+**用独特的眼睛，透过文字，让其他人看到技术的美好。**
